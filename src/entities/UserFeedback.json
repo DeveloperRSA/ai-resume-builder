@@ -1,0 +1,42 @@
+{
+  "name": "UserFeedback",
+  "type": "object",
+  "properties": {
+    "resume_id": {
+      "type": "string",
+      "description": "Reference to the resume"
+    },
+    "section": {
+      "type": "string",
+      "enum": [
+        "summary",
+        "experience",
+        "education",
+        "skills",
+        "certifications",
+        "projects"
+      ],
+      "description": "Section that was edited"
+    },
+    "original_content": {
+      "type": "string",
+      "description": "AI-generated content before edit"
+    },
+    "edited_content": {
+      "type": "string",
+      "description": "User-edited content"
+    },
+    "industry": {
+      "type": "string"
+    },
+    "role": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "resume_id",
+    "section",
+    "original_content",
+    "edited_content"
+  ]
+}
